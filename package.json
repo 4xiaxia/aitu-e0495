@@ -91,7 +91,7 @@
     "jszip": "^3.10.1",
     "localforage": "^1.10.0",
     "lucide-react": "^0.562.0",
-    "mermaid": "^11.12.2",
+    "mermaid": "^11.15.0",
     "mobile-detect": "^1.4.5",
     "open-color": "^1.9.1",
     "postmessage-duplex": "^1.2.0",
@@ -153,7 +153,7 @@
     "eslint-plugin-react-hooks": "4.6.0",
     "glob": "^13.0.0",
     "gray-matter": "^4.0.3",
-    "js-yaml": "^4.1.1",
+    "js-yaml": "^4.2.0",
     "jsdom": "~22.1.0",
     "nx": "19.3.0",
     "postcss": "^8.5.6",
@@ -164,9 +164,9 @@
     "tailwindcss": "^4.1.17",
     "ts-node": "10.9.1",
     "typescript": "~5.4.2",
-    "vite": "^6.2.2",
+    "vite": "^6.4.3",
     "vite-plugin-dts": "^4.5.3",
-    "vitest": "^3.0.8",
+    "vitest": "^3.2.6",
     "wait-on": "^9.0.3"
   }
 }
